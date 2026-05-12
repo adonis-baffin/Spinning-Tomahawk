@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RRR",
+    "R#S",
+    "SSS"
+  ],
+  "key": {
+    "R": {
+      "item": "minecraft:rotten_flesh"
+    },
+    "S": {
+      "item": "minecraft:spider_eye"
+    },
+    "#": {
+      "item": "spinning_tomahawk:spinning_tomahawk"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "spinning_tomahawk:berserker_spinning_tomahawk"
+  }
+}

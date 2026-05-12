@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "PTP",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:ice"
+    },
+    "T": {
+      "item": "spinning_tomahawk:spinning_tomahawk"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "spinning_tomahawk:frost_spinning_tomahawk"
+  }
+}

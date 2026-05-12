@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BNF",
+    "NEN",
+    "MNA"
+  ],
+  "key": {
+    "B": {
+      "item": "spinning_tomahawk:berserker_spinning_tomahawk"
+    },
+    "N": {
+      "item": "minecraft:nether_star"
+    },
+    "F": {
+      "item": "spinning_tomahawk:frost_spinning_tomahawk"
+    },
+    "E": {
+      "item": "spinning_tomahawk:ender_spinning_tomahawk"
+    },
+    "M": {
+      "item": "spinning_tomahawk:magnetic_spinning_tomahawk"
+    },
+    "A": {
+      "item": "spinning_tomahawk:blast_spinning_tomahawk"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "spinning_tomahawk:ultimate_spinning_tomahawk"
+  }
+}

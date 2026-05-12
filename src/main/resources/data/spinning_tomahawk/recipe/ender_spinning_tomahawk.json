@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "EEE",
+    "E#E",
+    "EEE"
+  ],
+  "key": {
+    "E": {
+      "item": "minecraft:ender_pearl"
+    },
+    "#": {
+      "item": "spinning_tomahawk:spinning_tomahawk"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "spinning_tomahawk:ender_spinning_tomahawk"
+  }
+}

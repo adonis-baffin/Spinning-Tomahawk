@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RRR",
+    "R#L",
+    "LLL"
+  ],
+  "key": {
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "L": {
+      "item": "minecraft:lapis_lazuli"
+    },
+    "#": {
+      "item": "spinning_tomahawk:spinning_tomahawk"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "spinning_tomahawk:magnetic_spinning_tomahawk"
+  }
+}

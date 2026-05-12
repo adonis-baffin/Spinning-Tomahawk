@@ -1,0 +1,19 @@
+{
+  "item.spinning_tomahawk.spinning_tomahawk": "Wirbelaxt",
+  "item.spinning_tomahawk.frost_spinning_tomahawk": "Frostwirbelaxt",
+  "item.spinning_tomahawk.magnetic_spinning_tomahawk": "Magnetic Spinning Tomahawk",
+  "entity.spinning_tomahawk.spinning_tomahawk": "Wirbelaxt",
+  "entity.spinning_tomahawk.frost_spinning_tomahawk": "Frostwirbelaxt",
+  "entity.spinning_tomahawk.magnetic_spinning_tomahawk": "Magnetic Spinning Tomahawk",
+  "entity.spinning_tomahawk.ender_spinning_tomahawk": "Ender Spinning Tomahawk",
+  "entity.spinning_tomahawk.berserker_spinning_tomahawk": "Berserker Spinning Tomahawk",
+  "entity.spinning_tomahawk.blast_spinning_tomahawk": "Blast Spinning Tomahawk",
+  "itemGroup.spinning_tomahawk": "Rotations-Tomahawk",
+  "tooltip.spinning_tomahawk.hold_for_description": "Halte _[shift]_ für Beschreibung",
+  "item.spinning_tomahawk.spinning_tomahawk.tooltip": "Eine wurfbare Axt, die_ in deine Hand zurückkehrt, nachdem sie ein Ziel getroffen hat oder die maximale Distanz erreicht. Kann Gras und Bäume entlang des Weges zerstören. Kann beidhändig geführt werden.",
+  "item.spinning_tomahawk.berserker_spinning_tomahawk.tooltip": "Hat eine_ 40% Chance,_ 7 zusätzlichen Schaden_ beim Treffer zu verursachen._ Heilt die Gesundheit und Sättigung des Werfers beim Treffer.",
+  "item.spinning_tomahawk.blast_spinning_tomahawk.tooltip": "Explodiert beim Aufprall_ mit Blöcken oder Kreaturen.",
+  "item.spinning_tomahawk.ender_spinning_tomahawk.tooltip": "Nach dem Wurf erneut rechtsklicken, während die Axt fliegt,_ um zu ihrer Position zu teleportieren._",
+  "item.spinning_tomahawk.frost_spinning_tomahawk.tooltip": "Verlangsamt_ und schwächt Ziele beim Treffer.",
+  "item.spinning_tomahawk.magnetic_spinning_tomahawk.tooltip": "Zieht nahegelegene_ Gegenstände und Erfahrungskugeln_ beim Flug an und bringt sie zurück."
+}

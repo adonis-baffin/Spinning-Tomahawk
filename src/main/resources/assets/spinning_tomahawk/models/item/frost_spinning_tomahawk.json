@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "spinning_tomahawk:item/frost_spinning_tomahawk"
+  }
+}

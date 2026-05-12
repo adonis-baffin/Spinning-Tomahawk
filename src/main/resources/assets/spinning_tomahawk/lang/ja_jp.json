@@ -1,0 +1,19 @@
+{
+  "item.spinning_tomahawk.spinning_tomahawk": "スピニング・トマホーク",
+  "item.spinning_tomahawk.frost_spinning_tomahawk": "フロスト・スピニング・トマホーク",
+  "item.spinning_tomahawk.magnetic_spinning_tomahawk": "マグネティック・スピニング・トマホーク",
+  "entity.spinning_tomahawk.spinning_tomahawk": "スピニング・トマホーク",
+  "entity.spinning_tomahawk.frost_spinning_tomahawk": "フロスト・スピニング・トマホーク",
+  "entity.spinning_tomahawk.magnetic_spinning_tomahawk": "マグネティック・スピニング・トマホーク",
+  "entity.spinning_tomahawk.ender_spinning_tomahawk": "Ender Spinning Tomahawk",
+  "entity.spinning_tomahawk.berserker_spinning_tomahawk": "Berserker Spinning Tomahawk",
+  "entity.spinning_tomahawk.blast_spinning_tomahawk": "Blast Spinning Tomahawk",
+  "itemGroup.spinning_tomahawk": "スピニングトマホーク",
+  "tooltip.spinning_tomahawk.hold_for_description": "_[shift]_ を押して説明を表示",
+  "item.spinning_tomahawk.spinning_tomahawk.tooltip": "投擲可能な斧。_目標に命中するか最大距離に達すると_手元に戻ってくる。飛行中の草や木を破壊できる。両手持ち可能。",
+  "item.spinning_tomahawk.berserker_spinning_tomahawk.tooltip": "命中時に_40%の確率で_追加の_7ダメージを与える。_命中時に使用者の体力と満腹度を回復する。",
+  "item.spinning_tomahawk.blast_spinning_tomahawk.tooltip": "ブロックまたは実体に命中すると_爆発する。",
+  "item.spinning_tomahawk.ender_spinning_tomahawk.tooltip": "投擲後、斧が飛行中に再度右クリックで_斧の位置にテレポートする。_",
+  "item.spinning_tomahawk.frost_spinning_tomahawk.tooltip": "命中時に対象に_移動速度低下と弱体化を付与する。"
+  "item.spinning_tomahawk.magnetic_spinning_tomahawk.tooltip": "飛行中に周囲のアイテムと_経験値オーブを吸い寄せ、_手元に持ち帰る。"
+}

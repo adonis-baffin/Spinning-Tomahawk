@@ -1,0 +1,19 @@
+{
+  "item.spinning_tomahawk.spinning_tomahawk": "Hacha Giratoria",
+  "item.spinning_tomahawk.frost_spinning_tomahawk": "Hacha Giratoria de Escarcha",
+  "item.spinning_tomahawk.magnetic_spinning_tomahawk": "Magnetic Spinning Tomahawk",
+  "entity.spinning_tomahawk.spinning_tomahawk": "Hacha Giratoria",
+  "entity.spinning_tomahawk.frost_spinning_tomahawk": "Hacha Giratoria de Escarcha",
+  "entity.spinning_tomahawk.magnetic_spinning_tomahawk": "Magnetic Spinning Tomahawk",
+  "entity.spinning_tomahawk.ender_spinning_tomahawk": "Ender Spinning Tomahawk",
+  "entity.spinning_tomahawk.berserker_spinning_tomahawk": "Berserker Spinning Tomahawk",
+  "entity.spinning_tomahawk.blast_spinning_tomahawk": "Blast Spinning Tomahawk",
+  "itemGroup.spinning_tomahawk": "Tomahawk Giratorio",
+  "tooltip.spinning_tomahawk.hold_for_description": "Mantén _[shift]_ para ver la descripción",
+  "item.spinning_tomahawk.spinning_tomahawk.tooltip": "Un hacha arrojadiza que_ vuelve a tu mano_ tras golpear un objetivo o alcanzar la distancia máxima. Puede limpiar hierba y árboles a lo largo del camino. Puede usarse con ambas manos.",
+  "item.spinning_tomahawk.berserker_spinning_tomahawk.tooltip": "Tiene un_ 40% de probabilidad_ de infligir_ 7 de daño extra al impactar._ Cura la salud y saciedad del lanzador al impactar.",
+  "item.spinning_tomahawk.blast_spinning_tomahawk.tooltip": "Explota al impactar_ con bloques o entidades.",
+  "item.spinning_tomahawk.ender_spinning_tomahawk.tooltip": "Tras lanzarla, haz clic derecho de nuevo mientras el hacha vuela_ para teletransportarte a su posición._",
+  "item.spinning_tomahawk.frost_spinning_tomahawk.tooltip": "Aplica_ Lentitud y Debilidad a los objetivos al impactar.",
+  "item.spinning_tomahawk.magnetic_spinning_tomahawk.tooltip": "Atrae_ objetos cercanos y orbes_ de experiencia mientras vuela y los trae de vuelta."
+}

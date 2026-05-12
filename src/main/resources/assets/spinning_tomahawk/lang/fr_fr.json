@@ -1,0 +1,19 @@
+{
+  "item.spinning_tomahawk.spinning_tomahawk": "Hache Tournoyante",
+  "item.spinning_tomahawk.frost_spinning_tomahawk": "Hache Tournoyante de Givre",
+  "item.spinning_tomahawk.magnetic_spinning_tomahawk": "Magnetic Spinning Tomahawk",
+  "entity.spinning_tomahawk.spinning_tomahawk": "Hache Tournoyante",
+  "entity.spinning_tomahawk.frost_spinning_tomahawk": "Hache Tournoyante de Givre",
+  "entity.spinning_tomahawk.magnetic_spinning_tomahawk": "Magnetic Spinning Tomahawk",
+  "entity.spinning_tomahawk.ender_spinning_tomahawk": "Ender Spinning Tomahawk",
+  "entity.spinning_tomahawk.berserker_spinning_tomahawk": "Berserker Spinning Tomahawk",
+  "entity.spinning_tomahawk.blast_spinning_tomahawk": "Blast Spinning Tomahawk",
+  "itemGroup.spinning_tomahawk": "Tomahawk Tournant",
+  "tooltip.spinning_tomahawk.hold_for_description": "Maintenez _[shift]_ pour la description",
+  "item.spinning_tomahawk.spinning_tomahawk.tooltip": "Une hache jetable qui_ revient dans votre main_ après avoir touché une cible ou atteint la distance maximale. Peut dégager l'herbe et les arbres le long du chemin. Peut être maniée à deux mains.",
+  "item.spinning_tomahawk.berserker_spinning_tomahawk.tooltip": "A_ 40% de chances_ d'infliger_ 7 dégâts supplémentaires à l'impact._ Soigne la santé et la saturation du lanceur à l'impact.",
+  "item.spinning_tomahawk.blast_spinning_tomahawk.tooltip": "Explose à l'impact_ avec des blocs ou des entités.",
+  "item.spinning_tomahawk.ender_spinning_tomahawk.tooltip": "Après le lancer, cliquez droit à nouveau pendant que la hache vole_ pour vous téléporter à sa position._",
+  "item.spinning_tomahawk.frost_spinning_tomahawk.tooltip": "Applique_ Lenteur et Faiblesse aux cibles à l'impact.",
+  "item.spinning_tomahawk.magnetic_spinning_tomahawk.tooltip": "Attire les_ objets proches et les orbes_ d'expérience en volant et les ramène."
+}
